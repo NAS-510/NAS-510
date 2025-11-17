@@ -39,6 +39,6 @@ I thrive at the intersection of data science rigor and functional planning pragm
 ---
 
 ## Contact  
-📧 [your.email@example.com](mailto:narenadithan@outlook.com)  
+📧 [Mail Me!](mailto:narenadithan@outlook.com)  
 *(Consider using an email address dedicated to professional or open source communications for privacy and security)*
 
